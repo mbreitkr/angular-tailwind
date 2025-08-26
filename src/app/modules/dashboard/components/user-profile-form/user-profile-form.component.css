@@ -1,0 +1,22 @@
+.user-profile-form {
+  background-color: white;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1rem;
+
+  /* TODO: Have form fields span entire container with centered button */
+
+  input:focus {
+    border-color: blue !important;
+  }
+
+  .form-button {
+    border: 2px solid black;
+    border-radius: 6px;
+    width: 100%;
+    max-width: 8rem;
+    cursor: pointer;
+  }
+}

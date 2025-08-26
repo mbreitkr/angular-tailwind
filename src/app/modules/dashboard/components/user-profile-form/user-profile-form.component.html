@@ -1,0 +1,30 @@
+<form class="user-profile-form" [formGroup]="userProfileForm" (submit)="onSubmit()">
+  <div class="form-field">
+    <label for="user-first-name">First Name</label>
+    <input type="text" id="user-first-name" formControlName="firstName" />
+    <app-form-validation-messages [formFieldControl]="userProfileForm.get('firstName')"></app-form-validation-messages>
+  </div>
+  <div class="form-field">
+    <label for="user-last-name">Last Name</label>
+    <input type="text" id="user-last-name" formControlName="lastName" />
+    <app-form-validation-messages [formFieldControl]="userProfileForm.get('lastName')"></app-form-validation-messages>
+  </div>
+  <div class="form-field">
+    <label for="user-email">Email</label>
+    <input type="email" id="user-email" formControlName="email" />
+    <app-form-validation-messages [formFieldControl]="userProfileForm.get('email')"></app-form-validation-messages>
+  </div>
+  <div class="form-field">
+    <label for="user-new-password">New Password</label>
+    <input type="password" id="user-new-password" formControlName="newPassword" />
+    <app-form-validation-messages
+      [formFieldControl]="userProfileForm.get('newPassword')"></app-form-validation-messages>
+  </div>
+  <div class="form-field">
+    <label for="user-confirm-password">Confirm Password</label>
+    <input type="password" id="user-confirm-password" formControlName="confirmPassword" />
+    <app-form-validation-messages
+      [formFieldControl]="userProfileForm.get('confirmPassword')"></app-form-validation-messages>
+  </div>
+  <button type="submit" class="form-button">Submit form</button>
+</form>

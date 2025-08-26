@@ -5,6 +5,7 @@ import { NftDualCardComponent } from '../../components/nft/nft-dual-card/nft-dua
 import { NftHeaderComponent } from '../../components/nft/nft-header/nft-header.component';
 import { NftSingleCardComponent } from '../../components/nft/nft-single-card/nft-single-card.component';
 import { Nft } from '../../models/nft';
+import { UserProfileFormComponent } from '../../components/user-profile-form/user-profile-form.component';
 
 @Component({
   selector: 'app-nft',
@@ -15,6 +16,7 @@ import { Nft } from '../../models/nft';
     NftSingleCardComponent,
     NftChartCardComponent,
     NftAuctionsTableComponent,
+    UserProfileFormComponent,
   ],
 })
 export class NftComponent implements OnInit {

@@ -1,0 +1,11 @@
+@if (formFieldControl()?.touched && formFieldControl()?.invalid) { @if (formFieldControl()?.hasError("required")) {
+<p class="validation-message">Required</p>
+} @else if (formFieldControl()?.hasError("minlength")) {
+<p class="validation-message">Enter a value no shorter than {{ minLength() }} characters</p>
+} @else if (formFieldControl()?.hasError("maxlength")) {
+<p class="validation-message">Enter a value no longer than {{ maxLength() }} characters</p>
+} @else if (formFieldControl()?.hasError("email")) {
+<p class="validation-message">Enter a valid email</p>
+} @else if (formFieldControl()?.hasError("pattern")) {
+<p class="validation-message">Value must contain 1 letter, 1 digit, and 1 special character</p>
+} }
